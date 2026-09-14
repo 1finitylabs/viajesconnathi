@@ -213,11 +213,16 @@
     display: flex; align-items: center; justify-content: center;
     overflow: hidden; position: relative;
   }
+  .nathi-photo {
+    width: 100%; height: 100%;
+    object-fit: cover; object-position: center 45%;
+    display: block;
+  }
   .nathi-avatar::after {
-    content: 'N';
-    font-family: var(--serif); font-size: 160px; font-weight: 700;
-    color: rgba(255,255,255,0.08);
-    position: absolute;
+    content: '';
+    position: absolute; inset: 0;
+    background: linear-gradient(to top, rgba(4,44,36,0.55) 0%, rgba(4,44,36,0) 45%);
+    pointer-events: none;
   }
   .nathi-avatar-label {
     position: absolute; bottom: 20px; left: 20px; right: 20px;
@@ -734,10 +739,7 @@
     <div class="nathi-inner">
       <div class="nathi-avatar-wrap">
         <div class="nathi-avatar">
-          <svg width="120" height="120" viewBox="0 0 120 120" style="position:relative;z-index:1;opacity:0.25;" fill="none">
-            <circle cx="60" cy="48" r="28" stroke="white" stroke-width="2"/>
-            <path d="M20 100c0-22 18-36 40-36s40 14 40 36" stroke="white" stroke-width="2" stroke-linecap="round"/>
-          </svg>
+          <img src="NATHI.webp" alt="Nathi en Magic Kingdom, insider de Disney en Orlando" class="nathi-photo" width="853" height="1280" loading="lazy" decoding="async">
         </div>
         <div class="nathi-avatar-label">
           <div class="nathi-avatar-label-name">Nathi</div>
